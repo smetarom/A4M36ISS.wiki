@@ -15,6 +15,7 @@ A otestuj spravnost instalace prikazem, ktery vypise hlasku, ze vse probehlo spr
 
 Rozbal nekam ze stranek predmetu docker-demo.zip. Jdi do rozbaleneho adresare a spust prikaz:
 > sudo docker build -t iss-app .
+
 ktery stahne image a pojmenuje ho "iss-app". Jmeno je volitelne.
 
 Spust aplikaci prikazem:
