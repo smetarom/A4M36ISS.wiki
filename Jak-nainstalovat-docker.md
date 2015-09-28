@@ -11,12 +11,5 @@ Po uspesne instalaci, spust docker service:
 A otestuj spravnost instalace prikazem, ktery vypise hlasku, ze vse probehlo spravne:
 > sudo docker run hello-world
 
-# Nainstalovat nas image
-
-Rozbal nekam ze stranek predmetu docker-demo.zip. Jdi do rozbaleneho adresare a spust prikaz:
-> sudo docker build -t iss-app .
-
-ktery stahne image a pojmenuje ho "iss-app". Jmeno je volitelne.
-
-Spust aplikaci prikazem:
-> sudo docker run -d -p 8080:8080 iss-app
+Docker image je na https://hub.docker.com/r/jpechane/course-sys-int-systems/
+> sudo docker run -it -p 9092:9092 -p 8080:8080 -p 8443:8443 jpechane/course-sys-int-systems
