@@ -28,3 +28,15 @@ nakopirovat data do containeru. Zvlada i slozky
 
 napojit se na container
 `docker attach <ID>`
+
+login pro stazeni image
+`docker login`
+
+stazeni image
+`docker pull mykogen/iss:v0.1`
+
+commitovani zmen
+`docker commit -m "add feature" -a "Marek" iss-one-dead mykogen/iss:v0.1`
+
+push do repozitare
+`docker push mykogen/iss:v0.1 `
